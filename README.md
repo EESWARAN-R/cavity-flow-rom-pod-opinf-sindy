@@ -71,7 +71,7 @@ cavity-flow-rom-pod-opinf-sindy/
 ├── requirements.txt
 ├── README.md
 │
-└── cavity_flow_data/  # Local dataset folder (not uploaded)
+└── cavity_flow_data/  
     ├── xy.txt
     ├── up001.txt
     ├── up002.txt
@@ -88,17 +88,14 @@ pip install -r requirements.txt
 
 ## Dataset Setup
 
-The dataset is not currently included in this repository.
+The dataset is included in this repository inside the
+`cavity_flow_data/` directory.
 
-Download the driven cavity flow dataset from:
+Ensure that this folder remains in the same directory as
+`cavity_flow_rom.py`.
 
-[J. Burkardt – Cavity Flow Datasets](https://people.sc.fsu.edu/~jburkardt/datasets/cavity_flow/cavity_flow.html)
-
-Place the extracted `cavity_flow_data` folder in the same directory as `cavity_flow_rom.py`.
-
-The folder should contain `xy.txt` and the velocity snapshot files `up001.txt` through `up500.txt`.
-
-Alternatively, set the `CAVITY_DATA` environment variable to the dataset folder location.
+The folder must contain `xy.txt` and velocity snapshot files
+`up001.txt` through `up500.txt`.
 
 ## Running the Project
 
@@ -119,8 +116,15 @@ The script performs POD, identifies the OpInf and SINDy models, evaluates their 
 - Singular Value Decomposition
 - Numerical integration using `solve_ivp`
 
-## Dataset Reference
+## Dataset Attribution and License
 
-J. Burkardt, *CAVITY_FLOW: Driven Cavity Flow Datasets*, Florida State University.
+The cavity-flow dataset used in this project was obtained from:
 
-https://people.sc.fsu.edu/~jburkardt/datasets/cavity_flow/cavity_flow.html
+John Burkardt, CAVITY_FLOW – Driven Cavity Flow Dataset,
+Florida State University.
+
+The dataset is included in this repository for reproducibility.
+Attribution is given to the original author.
+
+Original dataset source:
+https://people.sc.fsu.edu/~jburkardt/datasets/cavity_flow/
