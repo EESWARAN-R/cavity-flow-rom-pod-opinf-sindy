@@ -25,9 +25,9 @@ The two models are compared using their ability to reproduce the reduced-order d
 - Full-order state dimension: 3,362.
 - Number of retained POD modes: 5.
 
-The input parameter \(\alpha\) changes between two regimes:
-- First 250 snapshots: \(\alpha = 5/3\).
-- Remaining 250 snapshots: \(\alpha = 1/3\).
+The input parameter α changes between two regimes:
+- First 250 snapshots: α = 5/3.
+- Remaining 250 snapshots: α = 5/3.
 
 The first 400 snapshots are used for model fitting, while snapshots 401–500 are held out for testing.
 
