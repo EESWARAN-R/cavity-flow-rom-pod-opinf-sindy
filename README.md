@@ -53,14 +53,14 @@ This allows the models to be evaluated after the input change using the correspo
 ## Results
 
 The implementation evaluates:
-
+- Mean flow,raw flow field and fluctuation field.
 - Energy captured by the five retained POD modes.
 - Training and testing relative reconstruction errors.
 - Sensitivity to OpInf regularisation and SINDy sparsity thresholds.
 - POD-coordinate evolution and reconstructed flow fields.
-- Qualitative behaviour beyond the available data interval.
 
-Numerical results and visualisations will be added here after verification.
+
+
 
 ## Repository Structure
 
@@ -75,7 +75,8 @@ cavity-flow-rom-pod-opinf-sindy/
     ├── xy.txt
     ├── up001.txt
     ├── up002.txt
-    └── ...
+    ├── ...
+    └── up500.txt
 ```
 
 ## Installation
